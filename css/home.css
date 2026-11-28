@@ -5,7 +5,7 @@
 /* ---------- 메인 배너 ---------- */
 .hero {
   position: relative;
-  min-height: min(78vh, 680px);
+  min-height: min(52vh, 460px);
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -66,8 +66,8 @@
 }
 
 .hero__inner {
-  padding-top: 80px;
-  padding-bottom: 96px;
+  padding-top: 56px;
+  padding-bottom: 64px;
   text-align: center;
   animation: fadeUp 0.8s var(--ease) both;
 }
@@ -94,16 +94,8 @@
   color: transparent;
 }
 
-.hero__lead {
-  margin: 24px auto 0;
-  max-width: 520px;
-  font-size: clamp(0.95rem, 1.6vw, 1.0625rem);
-  color: var(--text-soft);
-  line-height: 1.8;
-}
-
 .hero__actions {
-  margin-top: 36px;
+  margin-top: 32px;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
