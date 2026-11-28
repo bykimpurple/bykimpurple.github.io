@@ -149,11 +149,37 @@
       "thumbnail": "https://i.imgur.com/gDC8WuT.png",
       "main": "https://i.imgur.com/gDC8WuT.png"
     },
+    "related": ["damian-ashford-f"],
     "platforms": {
       "caveduck": "https://caveduck.io/ko/share/characters/8821e0fc-76b9-4152-967f-69b38e1aeeff?rc=6w7AD3kec1&_share_hash=",
       "rofanai": "https://rofan.ai/character/1c59472d-776c-4a17-bb34-5e7a11f155d0"
     },
     "releaseDate": "2026-11-12",
+    "status": "released",
+    "featured": false,
+    "adult": true
+  },
+  {
+    "id": "damian-ashford-f",
+    "name": "데미안 애시포드",
+    "age": "32세",
+    "gender": "남성",
+    "occupation": "영국 국왕",
+    "description": "[F] Love needs no protocol. ─ 사랑에 예법은 필요 없죠.",
+    "genre": ["현대"],
+    "pairing": ["HL"],
+    "tags": ["국왕", "영국", "왕실", "왕비 간택", "능글"],
+    "profile": { "키": "188cm", "생일": "5월 19일" },
+    "images": {
+      "thumbnail": "https://i.imgur.com/QGbzImW.png",
+      "main": "https://i.imgur.com/QGbzImW.png"
+    },
+    "related": ["damian-ashford"],
+    "platforms": {
+      "caveduck": "https://caveduck.io/ko/share/characters/5a289ef1-e9ad-47f1-8683-449e4f6c5414?rc=6w7AD3kec1&_share_hash=",
+      "rofanai": "https://rofan.ai/character/a89606d1-1ddb-4e8a-91dd-bb664499a62b"
+    },
+    "releaseDate": "2026-11-28",
     "status": "released",
     "featured": false,
     "adult": true
