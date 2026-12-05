@@ -19,6 +19,7 @@
   KP.PLATFORMS = {
     caveduck: { label: '케이브덕', en: 'Caveduck' },
     rofanai: { label: '로판AI', en: 'RofanAI' },
+    bloom: { label: '블룸', en: 'Bloom' },
   };
 
   KP.params = new URLSearchParams(window.location.search);
@@ -515,7 +516,6 @@
       <div class="container footer__inner">
         <div class="footer__brand">
           <a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true">✦</span>KIMPURPLE</a>
-          <p class="footer__tagline">케이브덕 · 로판AI 캐릭터 아카이브</p>
         </div>
         <ul class="footer__links">
           ${NAV_ITEMS.map((item) => `<li><a href="${item.href}">${item.label}</a></li>`).join('')}

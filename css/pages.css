@@ -101,7 +101,8 @@
   object-fit: cover;
 }
 
-.link-card--rofanai .link-card__icon {
+.link-card--rofanai .link-card__icon,
+.link-card--bloom .link-card__icon {
   border-radius: 50%;
   background: transparent;
 }

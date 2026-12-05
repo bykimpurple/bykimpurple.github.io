@@ -13,6 +13,7 @@
       options: [
         ['caveduck', '케이브덕'],
         ['rofanai', '로판AI'],
+        ['bloom', '블룸'],
       ],
       match: (c, v) => c.platformKeys.includes(v),
     },

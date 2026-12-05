@@ -308,8 +308,8 @@
     gap: 8px;
   }
 
-  .play-buttons .btn {
-    flex: 1 1 100%;
+  .play-buttons {
+    grid-template-columns: 1fr;
   }
 
   .profile-grid__item {

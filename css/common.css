@@ -35,6 +35,7 @@
 
   --caveduck: #fbbf24;
   --rofanai: #f9a8d4;
+  --bloom: #7aa2ff;
 
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
   --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.35);
@@ -93,6 +94,7 @@
 
   --caveduck: #b45309;
   --rofanai: #be185d;
+  --bloom: #2563eb;
 
   --shadow-sm: 0 2px 8px rgba(60, 30, 100, 0.08);
   --shadow-md: 0 10px 30px rgba(60, 30, 100, 0.12);
@@ -524,12 +526,6 @@ ol {
   font-size: 1.15rem;
 }
 
-.footer__tagline {
-  margin-top: 8px;
-  font-size: 0.875rem;
-  color: var(--text-muted);
-}
-
 .footer__links {
   list-style: none;
   display: flex;
@@ -624,13 +620,20 @@ ol {
   color: #2a0716;
 }
 
+.btn--bloom {
+  background: var(--bloom);
+  color: #0a1230;
+}
+
 :root[data-theme="light"] .btn--caveduck,
-:root[data-theme="light"] .btn--rofanai {
+:root[data-theme="light"] .btn--rofanai,
+:root[data-theme="light"] .btn--bloom {
   color: #fff;
 }
 
 .btn--caveduck:hover,
-.btn--rofanai:hover {
+.btn--rofanai:hover,
+.btn--bloom:hover {
   box-shadow: var(--shadow-md);
   filter: brightness(1.05);
 }
@@ -721,6 +724,10 @@ ol {
 
 .platform-chip--rofanai {
   color: var(--rofanai);
+}
+
+.platform-chip--bloom {
+  color: var(--bloom);
 }
 
 /* ---------- 필터 칩 ---------- */
