@@ -120,19 +120,22 @@
     "age": "35세",
     "gender": "남성",
     "occupation": "유저의 전담 비서",
-    "description": "",
+    "description": "La mia preziosa signorina — 소중한 나의 아가씨",
     "genre": ["현대"],
     "pairing": ["HL"],
-    "tags": ["이탈리아", "비서"],
+    "tags": ["이탈리아", "비서", "무뚝뚝", "순애"],
     "profile": { "키": "184cm" },
     "images": {
-      "thumbnail": "https://i.imgur.com/2IgVMJK.png",
-      "main": "https://i.imgur.com/2IgVMJK.png"
+      "thumbnail": "https://i.imgur.com/xKQFhAx.png",
+      "main": "https://i.imgur.com/xKQFhAx.png"
     },
-    "platforms": {},
-    "releaseDate": "",
-    "status": "upcoming",
-    "featured": false
+    "platforms": {
+      "rofanai": "https://rofan.ai/character/29ae11e1-8b15-4622-8c1e-4c2608aee78d"
+    },
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "featured": false,
+    "adult": true
   },
   {
     "id": "damian-ashford",
