@@ -9,11 +9,39 @@
   const statChars = document.getElementById('stat-characters');
   const statUpcoming = document.getElementById('stat-upcoming');
 
-  const RECENT_COUNT = 4;
-  const UPCOMING_COUNT = 4;
+  const RECENT_COUNT = 8;
+  const UPCOMING_COUNT = 8;
 
   recentGrid.replaceChildren(KP.loadingState());
   upcomingGrid.replaceChildren(KP.loadingState());
+
+  /* ---------- 카드 슬라이드: 이전/다음 버튼 ---------- */
+  function setupSlider(track) {
+    const nav = document.querySelector(`.slider-nav[data-slider="${track.id}"]`);
+    if (!nav) return;
+    const [prev, next] = nav.querySelectorAll('.slider-btn');
+
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      nav.hidden = max <= 1;
+      prev.disabled = track.scrollLeft <= 1;
+      next.disabled = track.scrollLeft >= max - 1;
+    };
+
+    nav.addEventListener('click', (e) => {
+      const btn = e.target.closest('.slider-btn');
+      if (!btn) return;
+      // 한 화면에 보이는 만큼씩 넘김
+      track.scrollBy({ left: Number(btn.dataset.dir) * track.clientWidth, behavior: 'smooth' });
+    });
+    track.addEventListener('scroll', update, { passive: true });
+    new ResizeObserver(update).observe(track);
+    new MutationObserver(update).observe(track, { childList: true });
+    update();
+  }
+
+  setupSlider(recentGrid);
+  setupSlider(upcomingGrid);
 
   KP.getCharacters()
     .then((chars) => {

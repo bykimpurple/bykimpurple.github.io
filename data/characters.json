@@ -14,7 +14,7 @@
       "thumbnail": "https://i.imgur.com/xa3CPo5.png",
       "main": "https://i.imgur.com/xa3CPo5.png"
     },
-    "related": ["matteo-valentini"],
+    "related": ["edoardo-marini"],
     "platforms": {
       "caveduck": "https://caveduck.io/ko/share/characters/fd199277-aacc-4092-b557-759149216ad6?rc=6w7AD3kec1&_share_hash=",
       "rofanai": "https://rofan.ai/character/83c653b0-2e64-44a7-9199-5ffff4d47778"
@@ -70,28 +70,6 @@
     "adult": true
   },
   {
-    "id": "matteo-valentini",
-    "name": "마테오 발렌티니",
-    "age": "29세",
-    "gender": "남성",
-    "occupation": "호텔·레스토랑 사업가",
-    "description": "",
-    "genre": ["현대"],
-    "pairing": ["HL"],
-    "tags": ["이탈리아"],
-    "profile": { "키": "185cm" },
-    "images": {
-      "thumbnail": "https://i.imgur.com/MQjoOca.png",
-      "main": "https://i.imgur.com/MQjoOca.png"
-    },
-    "platforms": {},
-    "related": ["lorenzo-valentini"],
-    "releaseDate": "",
-    "status": "upcoming",
-    "featured": false,
-    "adult": true
-  },
-  {
     "id": "logan-hayes",
     "name": "로건 헤이스",
     "age": "21세",
@@ -129,6 +107,7 @@
       "thumbnail": "https://i.imgur.com/xKQFhAx.png",
       "main": "https://i.imgur.com/xKQFhAx.png"
     },
+    "related": ["lorenzo-valentini"],
     "platforms": {
       "rofanai": "https://rofan.ai/character/29ae11e1-8b15-4622-8c1e-4c2608aee78d"
     },

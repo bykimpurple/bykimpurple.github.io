@@ -208,3 +208,101 @@
   font-size: 0.8125rem;
   color: var(--text-muted);
 }
+
+/* ---------- 카드 슬라이드 (최근 출시 / 출시 예정) ---------- */
+.section-head__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.slider-nav {
+  display: flex;
+  gap: 6px;
+}
+
+.slider-nav[hidden] {
+  display: none;
+}
+
+.slider-btn {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  padding: 0 0 2px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text-soft);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color var(--dur) var(--ease), color var(--dur) var(--ease),
+    opacity var(--dur) var(--ease);
+}
+
+.slider-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.slider-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.card-slider {
+  --per-view: 4;
+  --gap: 24px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - (var(--per-view) - 1) * var(--gap)) / var(--per-view));
+  gap: var(--gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  /* 카드 hover 시 위로 뜨는 효과가 잘리지 않도록 여유 공간 */
+  padding: 8px 0 12px;
+  margin: -8px 0 -12px;
+}
+
+.card-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.card-slider > .char-card {
+  scroll-snap-align: start;
+}
+
+/* 비어 있거나 오류일 때는 안내 박스를 전체 너비로 */
+.card-slider:has(> .state) {
+  display: block;
+}
+
+@media (max-width: 1024px) {
+  .card-slider {
+    --per-view: 3;
+    --gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .card-slider {
+    --per-view: 2.3; /* 다음 카드가 살짝 보이게 */
+    --gap: 16px;
+  }
+}
+
+@media (max-width: 560px) {
+  .card-slider {
+    --per-view: 1.6;
+    --gap: 12px;
+  }
+
+  .slider-nav {
+    display: none;
+  }
+}

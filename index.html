@@ -63,9 +63,15 @@
             <span class="eyebrow">New arrivals</span>
             <h2 class="section-title" id="recent-title">최근 출시 캐릭터</h2>
           </div>
-          <a class="more-link" href="characters.html?sort=latest">전체 보기</a>
+          <div class="section-head__actions">
+            <div class="slider-nav" data-slider="recent-grid" hidden>
+              <button class="slider-btn" type="button" data-dir="-1" aria-label="이전 캐릭터">‹</button>
+              <button class="slider-btn" type="button" data-dir="1" aria-label="다음 캐릭터">›</button>
+            </div>
+            <a class="more-link" href="characters.html?sort=latest">전체 보기</a>
+          </div>
         </div>
-        <div class="card-grid" id="recent-grid"></div>
+        <div class="card-slider" id="recent-grid"></div>
       </div>
     </section>
 
@@ -77,9 +83,15 @@
             <span class="eyebrow">Coming soon</span>
             <h2 class="section-title" id="upcoming-title">출시 예정 캐릭터</h2>
           </div>
-          <a class="more-link" href="characters.html?status=upcoming">전체 보기</a>
+          <div class="section-head__actions">
+            <div class="slider-nav" data-slider="upcoming-grid" hidden>
+              <button class="slider-btn" type="button" data-dir="-1" aria-label="이전 캐릭터">‹</button>
+              <button class="slider-btn" type="button" data-dir="1" aria-label="다음 캐릭터">›</button>
+            </div>
+            <a class="more-link" href="characters.html?status=upcoming">전체 보기</a>
+          </div>
         </div>
-        <div class="card-grid" id="upcoming-grid"></div>
+        <div class="card-slider" id="upcoming-grid"></div>
         <p class="section-note">※ 출시 일정과 캐릭터 에셋(이미지·설정 등)은 변경될 수 있어요.</p>
       </div>
     </section>
