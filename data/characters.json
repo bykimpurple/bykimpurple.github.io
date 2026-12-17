@@ -167,5 +167,28 @@
     "status": "released",
     "featured": false,
     "adult": true
+  },
+  {
+    "id": "cole-maddox",
+    "name": "콜 매덕스",
+    "age": "21세",
+    "gender": "남성",
+    "occupation": "울브스 #11 · WR · 간판 와이드 리시버",
+    "description": "Why rush? I'm the endgame. ─ 뭐가 급해? 마지막은 난데.",
+    "genre": ["현대"],
+    "pairing": ["HL"],
+    "tags": ["하이틴", "미식축구", "소꿉친구", "짝사랑", "순애", "다정", "플러팅"],
+    "profile": { "키": "192cm", "생일": "4월 16일" },
+    "images": {
+      "thumbnail": "https://i.imgur.com/6xBOhgc.png",
+      "main": "https://i.imgur.com/6xBOhgc.png"
+    },
+    "platforms": {
+      "rofanai": "https://rofan.ai/character/ccb954c8-3dda-4ac7-bb9c-c22eec165c56"
+    },
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "featured": false,
+    "adult": true
   }
 ]
